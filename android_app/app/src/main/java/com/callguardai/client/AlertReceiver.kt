@@ -15,6 +15,9 @@ object AlertDispatcher {
 
     fun dispatch(context: Context, event: AlertEvent) {
         val appContext = context.applicationContext
+        // Wire encrypted storage directly on every alert
+        SecureAuditDatabase.storeEncryptedIncident(appContext, event.callId, event.toJson().toString())
+
         if (event.vibrate || event.label == "SCAM") {
             CallGuardAnalyticsStore.incrementScamsBlocked(appContext)
             Haptics.triggerScamAlert(appContext, event.cooldownBypass)

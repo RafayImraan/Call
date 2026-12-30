@@ -346,6 +346,10 @@ class MainActivity : ComponentActivity() {
         alertCardLayout.addView(alertReasonsTextView, stackedParams(topMarginDp = 4))
         alertCardLayout.addView(alertSnippetTextView, stackedParams(topMarginDp = 4))
         alertCardLayout.addView(alertLatencyTextView, stackedParams(topMarginDp = 4))
+        alertCardLayout.addView(
+            styledButton("📄 Export Incident Summary Log", primary = false) { exportIncidentSummary() },
+            stackedParams(topMarginDp = 8),
+        )
         root.addView(alertCardLayout, stackedParams(topMarginDp = 14))
 
         // 5. Trusted Contacts Whitelist Card
@@ -956,6 +960,21 @@ class MainActivity : ComponentActivity() {
         if (!::trustedStatusTextView.isInitialized) return
         val count = TrustedContactsManager.getTrustedNumbers(this).size
         trustedStatusTextView.text = "Trusted numbers saved: $count"
+    }
+
+    private fun exportIncidentSummary() {
+        val alert = latestAlert ?: return
+        val path = ScamAuditExporter.exportReport(
+            context = this,
+            callId = alert.callId,
+            riskLabel = alert.label,
+            score = alert.score,
+            reasons = alert.reasons,
+            transcript = alert.snippet,
+        )
+        if (path.isNotBlank()) {
+            Toast.makeText(this, "Exported summary to internal storage", Toast.LENGTH_LONG).show()
+        }
     }
 
     companion object {
