@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallGuard AI — Walidain ki Hifazat</string>
+    <string name="app_subtitle">Instant vibration &amp; voice alerts for scam, OTP, threat, and extortion speech. Consented live family protection.</string>
+
+    <string name="live_guard_header">Live Call Guard (Mic / Speakerphone)</string>
+    <string name="live_guard_hint">Put a suspicious call on speakerphone and tap Start. Runs on-device immediately even offline, and optionally syncs redacted text to your backend.</string>
+    <string name="live_start">Start Live Guard</string>
+    <string name="live_stop">Stop Live Guard</string>
+    <string name="live_test_alert">Test Vibration &amp; Alert</string>
+    <string name="live_test_snippet">apka jazzcash account block hoga, abhi oh tee pee code btao</string>
+    <string name="live_lang_auto">Auto</string>
+    <string name="live_lang_urdu">Urdu</string>
+    <string name="live_lang_english">English</string>
+    <string name="live_state_idle">IDLE — Tap Start Live Guard during a speakerphone call</string>
+    <string name="live_state_listening">LISTENING — Guarding speech for scams and threats</string>
+    <string name="live_state_alert">ALERT: %1$s detected!</string>
+    <string name="live_transcript_placeholder">Heard: -</string>
+    <string name="live_transcript_format">Heard: %1$s</string>
+    <string name="live_error_permission">Microphone permission required for Live Guard</string>
+    <string name="live_error_mic_busy">Mic unavailable/blocked by OS during this call — switch to Speakerphone or use Call Forwarding</string>
+    <string name="live_error_mic_retrying">Mic busy, retrying…</string>
+    <string name="live_error_retrying_code">Recognizer retrying (code %1$d)</string>
+    <string name="live_error_recognizer_missing">Speech recognition service not available on this device</string>
+    <string name="live_notif_title">CallGuard Live Guard</string>
+    <string name="live_notif_channel">CallGuard live microphone</string>
+    <string name="live_notif_channel_desc">Shows when opt-in speakerphone scam monitoring is active</string>
+
+    <string name="forwarding_status_header">Forwarding &amp; Notification Guard</string>
+    <string name="forwarding_mark_on">Mark forwarding ON</string>
+    <string name="forwarding_mark_off">Mark forwarding OFF</string>
+    <string name="forwarding_check_ussd">Dial *#21# forwarding check</string>
+    <string name="notification_access_button">Enable WhatsApp / SMS Notification Guard</string>
+    <string name="notification_access_error">Could not open Notification Access settings</string>
+
+    <string name="backend_url_header">Backend Sync (Optional)</string>
+    <string name="backend_url_hint">WebSocket backend (ws://host:8000)</string>
+    <string name="api_key_hint">Optional API key (leave blank for local dev)</string>
+    <string name="preset_usb">USB (127.0.0.1)</string>
+    <string name="preset_emulator">Emulator (10.0.2.2)</string>
+    <string name="call_id_header">Call ID</string>
+    <string name="call_id_hint">call_id</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="state_disconnected">DISCONNECTED</string>
+    <string name="state_disconnected_title">Disconnected</string>
+    <string name="state_connecting">Connecting</string>
+    <string name="error_missing_backend_or_call_id">Enter a backend URL and call_id</string>
+    <string name="error_start_service">Could not start connection service</string>
+
+    <string name="latest_alert_header">Latest alert</string>
+    <string name="alert_none">No alert yet</string>
+    <string name="alert_score_placeholder">Score: -</string>
+    <string name="alert_reasons_placeholder">Reasons: -</string>
+    <string name="alert_snippet_placeholder">Snippet: -</string>
+    <string name="alert_latency_placeholder">Latency: -</string>
+    <string name="alert_score_format">Score: %1$s</string>
+    <string name="alert_reasons_format">Reasons: %1$s</string>
+    <string name="alert_snippet_format">Snippet: %1$s</string>
+    <string name="alert_latency_format">Latency: %1$d ms</string>
+    <string name="alert_no_reasons">no reasons</string>
+    <string name="alert_empty_snippet">empty snippet</string>
+
+    <string name="feedback_header">Feedback for latest alert</string>
+    <string name="feedback_true_scam">True scam</string>
+    <string name="feedback_false_positive">False positive</string>
+    <string name="feedback_normal">Normal</string>
+    <string name="feedback_none_sent">No feedback sent yet</string>
+    <string name="feedback_need_alert">Receive an alert before sending feedback</string>
+    <string name="feedback_need_url">Enter a backend URL before sending feedback</string>
+    <string name="feedback_sending">Sending feedback</string>
+    <string name="feedback_saved_format">Feedback saved for %1$s</string>
+    <string name="feedback_failed_http_format">Feedback failed with HTTP %1$d</string>
+    <string name="feedback_failed_error_format">Feedback failed: %1$s</string>
+    <string name="feedback_notes_default">Android client feedback</string>
+</resources>
