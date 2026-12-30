@@ -1,7 +1,6 @@
 package com.callguardai.client
 
 import android.content.Context
-import android.os.Environment
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -19,8 +18,7 @@ object ScamAuditExporter {
         try {
             val timeStamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
             val fileName = "CallGuard_Report_${callId}_$timeStamp.txt"
-            val dir = context.getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS)
-                ?: context.filesDir
+            val dir = File(context.filesDir, "audit_reports")
             if (!dir.exists()) {
                 dir.mkdirs()
             }
